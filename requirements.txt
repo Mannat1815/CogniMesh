@@ -1,0 +1,15 @@
+langchain 
+langgraph 
+langchain_community 
+langchain_openai 
+langchain_huggingface 
+sentence-transformers 
+faiss-cpu 
+
+
+tiktoken 
+streamlit 
+uuid 
+
+PyPDF2 
+markdown
