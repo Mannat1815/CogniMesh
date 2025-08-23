@@ -7,7 +7,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Hardcoded API key
-API_KEY = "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"
+API_KEY = "add your openrouter keys"
 BASE_URL = "https://openrouter.ai/api/v1"
 
 # Configure OpenRouter API with free models
@@ -78,5 +78,6 @@ llm_configs = {
         openai_api_base=BASE_URL,
     ),
 }
+
 
 logger.info("Initialized llm_configs with free models")
