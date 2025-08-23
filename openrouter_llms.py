@@ -7,7 +7,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Hardcoded API key
-API_KEY = "add your openrouter keys"
+API_KEY = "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"
 BASE_URL = "https://openrouter.ai/api/v1"
 
 # Configure OpenRouter API with free models
