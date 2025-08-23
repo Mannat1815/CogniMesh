@@ -1,14 +1,22 @@
 # openrouter_llms.py
-from langchain_community.chat_models import ChatOpenAI
+import os
 import logging
+from langchain_community.chat_models import ChatOpenAI
+from dotenv import load_dotenv
+
+# Load environment variables from .env (for local dev)
+load_dotenv()
 
 # Set up logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-# Hardcoded API key
-API_KEY = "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"
+# Get API key from environment or Streamlit secrets
+API_KEY = os.getenv("OPENROUTER_API_KEY")
 BASE_URL = "https://openrouter.ai/api/v1"
+
+if not API_KEY:
+    logger.warning("⚠️ OPENROUTER_API_KEY not found. Please set it in Streamlit secrets or .env")
 
 # Configure OpenRouter API with free models
 llm_configs = {
@@ -79,5 +87,5 @@ llm_configs = {
     ),
 }
 
+logger.info("✅ Initialized llm_configs with free models")
 
-logger.info("Initialized llm_configs with free models")
